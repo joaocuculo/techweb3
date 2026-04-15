@@ -13,6 +13,11 @@ return new class extends Migration
     {
         Schema::create('books', function (Blueprint $table) {
             $table->id();
+            $table->string('title');
+            $table->string('author');
+            $table->string('publisher');
+            $table->string('published_date');
+            $table->string('page_count');
             $table->timestamps();
         });
     }

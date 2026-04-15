@@ -12,7 +12,8 @@ class RatingController extends Controller
      */
     public function index()
     {
-        //
+        $ratings = Rating::with(['book', 'user'])->get();
+        return response()->json($ratings);
     }
 
     /**
